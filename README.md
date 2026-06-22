@@ -9,11 +9,17 @@ Combinando mi formación como ingeniera civil con mis nuevas competencias técni
 🛠  Habilidades técnicas
 
 ✅ Diseño, ejecución y documentación de casos de prueba.
+
 🐞 Detección, análisis y reporte de defectos (bugs).
+
 🧪 Ejecución de pruebas manuales funcionales, de integración y regresión.
+
 🔌 Validación y pruebas de APIs REST con Postman.
+
 📊 Elaboración de evidencias, métricas e informes de calidad en JIRA.
+
 🔍 Seguimiento y gestión del ciclo de vida de incidencias.
+
 🚀 Compromiso con la mejora continua y el aseguramiento de la calidad del software
 
 
@@ -44,6 +50,8 @@ Competencias y Resultados Técnicos:
       Diseño y ejecución de casos de prueba detallados (e.g., UR-1, UR-2, Urban-Reserva-1).
 
       Reporte y seguimiento de incidencias críticas en JIRA, documentando bloqueos funcionales (e.g., bugs BU-24, BU-29).
+
+   Enlace: [Documentación en Google drive](https://drive.google.com/drive/folders/1zzHxlzgGVLA9aOu2MyQfv1ivE9EnDw_K?usp=drive_link)
 
 2. Urban Grocery – Pruebas Técnicas de API
 
@@ -76,7 +84,8 @@ Competencias y Resultados Técnicos:
       - Reporte, seguimiento y análisis de incidencias críticas en JIRA (e.g., bug UG-1 relacionado con la validación de 
       IDs no existentes).
 
-
+   Enlace: [Documentación en Google drive](https://drive.google.com/drive/folders/165C6tWLdLfLXg7f6AdPgjcozlrh5-eWO?usp=drive_link)
+   
 📬 ¿Trabajamos juntos?
 
 "Gracias por visitar mi portafolio.
