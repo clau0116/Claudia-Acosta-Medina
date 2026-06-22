@@ -9,18 +9,13 @@ Combinando mi formación como ingeniera civil con mis nuevas competencias técni
 🛠  Habilidades técnicas
 
 ✅ Diseño, ejecución y documentación de casos de prueba.
-
 🐞 Detección, análisis y reporte de defectos (bugs).
-
 🧪 Ejecución de pruebas manuales funcionales, de integración y regresión.
-
 🔌 Validación y pruebas de APIs REST con Postman.
-
 📊 Elaboración de evidencias, métricas e informes de calidad en JIRA.
-
 🔍 Seguimiento y gestión del ciclo de vida de incidencias.
-
 🚀 Compromiso con la mejora continua y el aseguramiento de la calidad del software
+
 
 🚀 Proyectos Destacados
 
