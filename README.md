@@ -37,7 +37,8 @@ Competencias y Resultados Técnicos:
 
       Mapas Mentales y Diagramas de Flujo: Utilizados para visualizar la lógica del sistema y los flujos críticos de reserva.
 
-      Clases de Equivalencia: Aplicación de esta técnica para optimizar la cobertura de pruebas, garantizando la validación de diversos escenarios (entradas válidas/inválidas, tarifas, tipos de rutas).
+      Clases de Equivalencia: Aplicación de esta técnica para optimizar la cobertura de pruebas, garantizando la validación 
+      de diversos escenarios (entradas válidas/inválidas, tarifas, tipos de rutas).
 
    Ejecución Cross-Browser: Validación exitosa de flujos críticos en Chrome (800x600) y Firefox (1920x1080), asegurando consistencia visual y funcional.
 
@@ -62,19 +63,23 @@ Competencias y Resultados Técnicos:
 
       - Validación de métodos POST para la adición de productos a kits existentes.
 
-      - Verificación de la integración entre frontend y backend, asegurando respuestas correctas (códigos 200 OK y 400 Bad Request).
+      - Verificación de la integración entre frontend y backend, asegurando respuestas correctas 
+      (códigos 200 OK y 400 Bad Request).
 
    Pruebas de Lógica de Negocio y Límites:
 
-      - Validación de reglas críticas, como el límite máximo de 30 artículos por conjunto (error handling para sobrepasar la capacidad).
+      - Validación de reglas críticas, como el límite máximo de 30 artículos por conjunto (error handling para sobrepasar 
+      la capacidad).
 
       - Pruebas de integridad de datos, incluyendo la gestión de productos repetidos y validación de IDs inexistentes.
 
    Gestión Documental y de Defectos:
 
-      - Diseño y ejecución de casos de prueba detallados (e.g., UG-1 a UG-5) con especificaciones claras de cuerpo JSON y endpoints.
+      - Diseño y ejecución de casos de prueba detallados (e.g., UG-1 a UG-5) con especificaciones claras de cuerpo JSON y 
+      endpoints.
 
-      - Reporte, seguimiento y análisis de incidencias críticas en JIRA (e.g., bug UG-1 relacionado con la validación de IDs no existentes).
+      - Reporte, seguimiento y análisis de incidencias críticas en JIRA (e.g., bug UG-1 relacionado con la validación de 
+      IDs no existentes).
 
 
 📬 ¿Trabajamos juntos?
